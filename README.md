@@ -17,6 +17,7 @@ Trabalho com qualidade de software há quase 5 anos, atualmente na **Hitss**, at
 - Validação de tagueamento (analytics) por jornada
 - Gestão de testes no **Jira + Xray**
 - Investigação de bugs separando front-end, back-end e regra de negócio
+- Criei um assistente com IA que centraliza o conhecimento de testes da squad (cenários, evidências, tags e APIs)
 
 ## 🏅 Certificações
 
