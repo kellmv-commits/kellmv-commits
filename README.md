@@ -43,7 +43,7 @@ Trabalho com qualidade de software há quase 5 anos, atualmente na **Hitss**, at
 
 | Projeto | O que mostra |
 |---|---|
-| playwright-e2e-portfolio | Automação E2E com Page Object Model, massas de teste por variável de ambiente, relatório HTML e CI no GitHub Actions |
+| [playwright-e2e-portfolio](https://github.com/kellmv-commits/playwright-e2e-portfolio) | Automação E2E com Page Object Model, massas de teste por variável de ambiente, relatório HTML e CI no GitHub Actions |
 | api-tests-serverest | Testes de API (contratos, status, cenários negativos) com Playwright |
 | a11y-responsive-tests | Acessibilidade WCAG com axe-core em desktop, tablet e mobile |
 | qa-docs | Exemplos de plano de testes, cenários em Gherkin e modelos de bug report |
