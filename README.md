@@ -19,6 +19,10 @@ Trabalho com qualidade de software há quase 5 anos, atualmente na **Hitss**, at
 - Investigação de bugs separando front-end, back-end e regra de negócio
 - Criei um assistente com IA que centraliza o conhecimento de testes da squad (cenários, evidências, tags e APIs)
 
+## 🎓 Formação
+
+- **Pós-graduação em Engenharia de Software**, FAMEESP (2025, 600h), com disciplinas de Teste de Software, Qualidade de Software e Engenharia de Requisitos
+
 ## 🏅 Certificações
 
 - **ISTQB® CTFL**: Certified Tester Foundation Level, syllabus 4.0 (fev/2025)
