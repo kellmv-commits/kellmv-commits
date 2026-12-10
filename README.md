@@ -2,7 +2,7 @@
 
 **QA Engineer** | CTFL | Automação de Testes com Playwright + TypeScript | Testes de API | Acessibilidade
 
-Trabalho com qualidade de software há quase 5 anos, atualmente na **Claro**, garantindo a qualidade dos fluxos de atendimento de um portal de autoatendimento web usado por milhões de clientes. Estou focada em evoluir na parte técnica e em transformar testes manuais em automação confiável e fácil de manter.
+Trabalho com qualidade de software há quase 5 anos, atualmente na **Hitss**, atendendo uma grande empresa de telecom e garantindo a qualidade dos fluxos de atendimento de um portal de autoatendimento web usado por milhões de clientes. Estou focada em evoluir na parte técnica e em transformar testes manuais em automação confiável e fácil de manter.
 
 ---
 
